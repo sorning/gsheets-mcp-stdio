@@ -1,0 +1,16 @@
+# 敏感凭据 (你已经包含了核心)
+credentials.json
+*.json
+!example.json  # 如果有示例文件可以排除
+
+# Python 环境变量
+.env
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# 操作系统与 IDE
+.DS_Store
+.vscode/
+.idea/

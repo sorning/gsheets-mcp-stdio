@@ -1,0 +1,10 @@
+services:
+  gsheet-mcp:
+    build: .
+    container_name: gsheet-mcp-fast
+    stdin_open: true
+    tty: true
+    # 这一行将宿主机的 credentials.json 映射到容器内的 /app 目录下
+    volumes:
+      - ./credentials.json:/app/credentials.json:ro
+    restart: always
